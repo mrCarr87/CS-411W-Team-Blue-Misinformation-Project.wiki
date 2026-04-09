@@ -1,4 +1,4 @@
-**Authors:** Christopher Artis
+**Authors:** Christopher Artis <br>
 Glossary & Definitions
 
 **Algorithm:** a process or set of rules to be followed in calculations or other problem-
