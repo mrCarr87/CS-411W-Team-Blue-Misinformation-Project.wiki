@@ -3,7 +3,7 @@
 - [[Analyzation]]
   - [[How to Analyze an Article]]
   - [[How to Analyze Text]]
-- [[User Interface And Dashboard]]
 - [[Database Schema]]
+- [[User Interface And Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
