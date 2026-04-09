@@ -2,5 +2,6 @@
 - [[Table of Contents]]
 - [[Analyzation]]
   - [[How to Analyze an Article]]
+- [[User Interface And Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
