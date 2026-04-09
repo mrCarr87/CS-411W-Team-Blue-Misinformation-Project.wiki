@@ -4,6 +4,5 @@
   - [[How to Analyze an Article]]
   - [[How to Analyze Text]]
 - [[User Interface And Dashboard]]
-- [[Database Schema]]
 - [[Glossary & Definitions]]
 - [[References]]
