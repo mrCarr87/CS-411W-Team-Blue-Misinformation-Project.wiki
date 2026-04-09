@@ -1,4 +1,5 @@
 - [[Home]]
 - [[Table of Contents]]
+- [[How to Analyze an Article]]
 - [[Glossary & Definitions]]
 - [[References]]
