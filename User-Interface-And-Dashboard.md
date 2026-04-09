@@ -28,6 +28,6 @@ The search bar allows for quick search of previous analyses whether it be text o
 ### Analytics
 Analytics gives you a brief summarization of all of your previous submissions. It will tell you the average score of previous submissions, if the scores of the last 5 analyses are declining, maintaining, or increasing in score, what the top domain you searched is, and how many items need further review.
 ### Saved Articles
-This is a compiled list of your saved articles (how to save articles is discussed in [How to Analyze an Article](#How-to-Analyze-an-Article))
+This is a compiled list of your saved articles (how to save articles is discussed in How to Analyze an Article)
 ### Submission history
 This is a compiled list of all articles you have analyzed previously for you to return back to and review. All analyzed submissions will be saved here and do not need to be manually saved
