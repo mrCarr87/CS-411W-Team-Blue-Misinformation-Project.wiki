@@ -1,6 +1,6 @@
-References
-
 **Authors:** Marc Ryan Carretero
+
+References
 
 1.) “Captain Fact.” Rand.org, https://www.rand.org/research/projects/truth-decay/fighting-disinformation/search/items/captain-fact.html. Accessed 27 Sept. 2025.
 2.) “Lead Stories FactChecker.” Rand.org, https://www.rand.org/research/projects/truth-decay/fighting-disinformation/search/items/lead-stories-factchecker.html. Accessed 27 Sept. 2025.
