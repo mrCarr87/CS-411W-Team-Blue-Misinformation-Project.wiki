@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Table of Contents]]
+- [[Glossary & Definitions]]
 - [[References]]
