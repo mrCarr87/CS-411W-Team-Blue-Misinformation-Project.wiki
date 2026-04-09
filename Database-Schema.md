@@ -40,8 +40,3 @@ The database consists of interconnected tables that manage users, article submis
 
 - **Separate analysis tables**  
   Keeps AI results modular and scalable  
-
-## Future Improvements
-- Auto-update source credibility using aggregated article scores  
-- Cache results to reduce repeated AI calls  
-- Expand dataset for improved accuracy  
