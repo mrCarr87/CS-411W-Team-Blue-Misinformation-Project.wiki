@@ -6,5 +6,6 @@ Table of Contents
 - [[Glossary & Definitions]]
 - [[Analyzation]]
   - [[How to Analyze an Article]]
+  - [[How to Analyze Text]]
 - [[User Interface And Dashboard]]
 - [[References]]
