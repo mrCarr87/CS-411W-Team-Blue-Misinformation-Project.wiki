@@ -2,4 +2,4 @@
 
 Table of Contents
 
-- [Glossary & Definitions](Glossary-&-Definitions.md)
+- [Glossary & Definitions](Glossary-&-Definitions)
