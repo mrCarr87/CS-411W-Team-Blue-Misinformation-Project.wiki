@@ -6,6 +6,7 @@ Table of Contents
 - [[Analyzation]]
   - [[How to Analyze an Article]]
   - [[How to Analyze Text]]
+- [[How to Compare Articles]]
 - [[Database Schema]]
 - [[User Interface And Dashboard]]
 - [[Admin User Interface and Dashboard]]
