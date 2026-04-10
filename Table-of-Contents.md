@@ -8,5 +8,6 @@ Table of Contents
   - [[How to Analyze Text]]
 - [[Database Schema]]
 - [[User Interface And Dashboard]]
+- [[Admin User Interface and Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
