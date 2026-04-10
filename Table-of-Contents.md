@@ -1,4 +1,4 @@
-**Authors:** Christopher Artis
+**Authors:** Christopher Artis, Marc Ryan Carretero
 
 Table of Contents
 
