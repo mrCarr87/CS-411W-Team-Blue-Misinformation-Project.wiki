@@ -11,5 +11,6 @@ Table of Contents
 - [[User Interface And Dashboard]]
   - [[How to Navigate the User Dashboard]]
 - [[Admin User Interface and Dashboard]]
+- [[Browser Extension]]
 - [[Glossary & Definitions]]
 - [[References]]
