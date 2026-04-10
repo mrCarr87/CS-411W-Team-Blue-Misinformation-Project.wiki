@@ -6,6 +6,7 @@
 - [[How to Compare Articles]]
 - [[Database Schema]]
 - [[User Interface And Dashboard]]
+  - [[How to Navigate the User Dashboard]]
 - [[Admin User Interface and Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
