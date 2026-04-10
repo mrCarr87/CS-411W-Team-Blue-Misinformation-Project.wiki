@@ -6,6 +6,7 @@ Table of Contents
 - [[Analyzation]]
   - [[How to Analyze an Article]]
   - [[How to Analyze Text]]
+- [[Database Schema]]
 - [[User Interface And Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
