@@ -1,4 +1,4 @@
-Authors: Carter Gray
+**Authors:** Carter Gray
 
 This page explains how to navigate and use the Dashboard to manage analyzed articles.
 
