@@ -1,4 +1,4 @@
-**Authors:** Carter Gray
+**Authors:** Carter Gray, Marc Ryan Carretero
 
 # Dashboard
 
