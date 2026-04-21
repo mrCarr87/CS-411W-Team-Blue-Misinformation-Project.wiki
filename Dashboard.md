@@ -93,6 +93,22 @@ To move an article from history to saved:
 
 In order to compare articles, you must select two articles that you had inputted before while logged in.  
 
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 7 28 49 PM" src="https://github.com/user-attachments/assets/1581e036-9308-4d55-a228-2bcca74df2cd" />
+
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 7 34 49 PM" src="https://github.com/user-attachments/assets/363e6670-6501-4400-8016-108d20a58df3" />
+
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 7 35 46 PM" src="https://github.com/user-attachments/assets/8c196812-054e-4ec3-a070-e35729c062f6" />
+
+After you had selected two articles, a button and message will appear near the top of the dashboard that will indicate and allow you to compare the two articles you had selected.  
+
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 7 36 34 PM" src="https://github.com/user-attachments/assets/e50fdc14-2603-4c77-a0e8-660f727cb7bb" />
+
+Pressing it, you will be shown a card that show the two articles side by side displaying information about the articles, their credibility scores, and a text preview for them.  Additionally, you will get the option to view the original article through a button at the bottom of each article. 
+
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 7 44 40 PM" src="https://github.com/user-attachments/assets/902e3d9f-4aaf-4b7e-859d-eaf868041de3" />
+
+Once you are finished, you can click the close button near the top of the card and clear the selection of articles through the clear button.  
+
 
 ## Creating a New Analysis
 
