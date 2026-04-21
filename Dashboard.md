@@ -91,7 +91,7 @@ To move an article from history to saved:
 
 ## Comparing Articles
 
-This is where the comparing articles section will go.
+In order to compare articles, you must select two articles that you had inputted before while logged in.  
 
 
 ## Creating a New Analysis
