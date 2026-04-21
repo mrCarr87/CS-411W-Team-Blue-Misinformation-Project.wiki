@@ -10,5 +10,6 @@
 - [[Admin User Interface and Dashboard]]
 - [[Browser Extension]]
 - [[User Manual]]
+  - [[Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
