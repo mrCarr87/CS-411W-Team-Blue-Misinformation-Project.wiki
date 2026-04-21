@@ -9,5 +9,6 @@
   - [[How to Navigate the User Dashboard]]
 - [[Admin User Interface and Dashboard]]
 - [[Browser Extension]]
+- [[User Manual]]
 - [[Glossary & Definitions]]
 - [[References]]
