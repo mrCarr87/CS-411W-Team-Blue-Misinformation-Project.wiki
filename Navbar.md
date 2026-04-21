@@ -1,6 +1,6 @@
 **Authors:** Carter Gray
 
-# Main Navbar
+# Navbar
 
 <img width="846" height="120" alt="image" src="https://github.com/user-attachments/assets/4e4f6fe1-03d1-43a7-95e2-7fd47c169eb0" />
 
@@ -11,7 +11,7 @@ From left to right:
 * Upon clicking, the "Register" button will direct the user to the "Register" page, which serves as a place for users to create an account.
 * Upon clicking, the "Login" button will direct the user to the "Login" page, which serves as a gateway to allow users to log in and view their dashboard.
 
-## Alternative Version
+## Alternative Navbar
 
 <img width="894" height="124" alt="image" src="https://github.com/user-attachments/assets/82e00ea9-b1c0-4577-812b-1a26f72aeb35" />
 
