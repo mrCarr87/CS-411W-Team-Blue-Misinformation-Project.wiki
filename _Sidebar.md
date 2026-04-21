@@ -11,5 +11,6 @@
 - [[Browser Extension]]
 - [[User Manual]]
   - [[Dashboard]]
+  - [[Navbar]]
 - [[Glossary & Definitions]]
 - [[References]]
