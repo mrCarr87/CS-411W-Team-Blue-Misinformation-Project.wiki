@@ -1,4 +1,4 @@
-**Authors:** Christopher Artis, Marc Ryan Carretero
+**Authors:** Christopher Artis, Marc Ryan Carretero, Carter Gray
 
 Table of Contents
 
@@ -6,11 +6,13 @@ Table of Contents
 - [[Analyzation]]
   - [[How to Analyze an Article]]
   - [[How to Analyze Text]]
-- [[How to Compare Articles]]
 - [[Database Schema]]
 - [[User Interface And Dashboard]]
   - [[How to Navigate the User Dashboard]]
+  - [[How to Compare Articles]]
 - [[Admin User Interface and Dashboard]]
 - [[Browser Extension]]
+- [[User Manual]]
+  - [[Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
