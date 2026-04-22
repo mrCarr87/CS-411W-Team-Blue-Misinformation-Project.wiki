@@ -13,5 +13,6 @@
   - [[Dashboard]]
   - [[Admin Dashboard]]
   - [[Navbar]]
+  - [[Logging in]]
 - [[Glossary & Definitions]]
 - [[References]]
