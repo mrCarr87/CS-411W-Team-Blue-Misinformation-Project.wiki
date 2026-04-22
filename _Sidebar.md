@@ -12,5 +12,6 @@
 - [[User Manual]]
   - [[Dashboard]]
   - [[Navbar]]
+  - [[Admin Dashboard]]
 - [[Glossary & Definitions]]
 - [[References]]
