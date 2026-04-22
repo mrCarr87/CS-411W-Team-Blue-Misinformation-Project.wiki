@@ -14,5 +14,6 @@
   - [[Admin Dashboard]]
   - [[Navbar]]
   - [[Logging in]]
+  - [[Registering]]
 - [[Glossary & Definitions]]
 - [[References]]
