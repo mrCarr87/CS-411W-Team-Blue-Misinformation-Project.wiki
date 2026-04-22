@@ -14,6 +14,7 @@ Table of Contents
 - [[Browser Extension]]
 - [[User Manual]]
   - [[Dashboard]]
+  - [[Admin Dashboard]]
   - [[Navbar]]
 - [[Glossary & Definitions]]
 - [[References]]
