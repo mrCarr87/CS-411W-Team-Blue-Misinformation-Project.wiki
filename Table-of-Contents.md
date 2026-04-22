@@ -16,5 +16,6 @@ Table of Contents
   - [[Dashboard]]
   - [[Admin Dashboard]]
   - [[Navbar]]
+  - [[Logging in]]
 - [[Glossary & Definitions]]
 - [[References]]
