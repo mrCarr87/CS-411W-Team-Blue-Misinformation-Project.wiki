@@ -34,3 +34,7 @@ If a user forgets the password for their account, they can click the Forgot pass
 
 If the user fills in the correct email for a valid account, they will be sent an email with a token.
 <img width="643" height="61" alt="Screenshot 2026-04-21 at 8 07 08 PM" src="https://github.com/user-attachments/assets/a0cd4cf3-8347-4078-92ff-ca2afa702fef" />
+
+Upon succession, the user will be able to fill out the Set New Password form.
+
+<img width="401" height="339" alt="Screenshot 2026-04-21 at 8 10 01 PM" src="https://github.com/user-attachments/assets/b6bd1f4a-68a3-4ce5-9c08-32b879da360f" />
