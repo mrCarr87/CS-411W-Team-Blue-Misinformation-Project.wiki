@@ -11,7 +11,7 @@
 - [[Browser Extension]]
 - [[User Manual]]
   - [[Dashboard]]
-  - [[Navbar]]
   - [[Admin Dashboard]]
+  - [[Navbar]]
 - [[Glossary & Definitions]]
 - [[References]]
