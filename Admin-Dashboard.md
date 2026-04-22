@@ -35,6 +35,35 @@ In this section, you will be able to view the sources that you had saved to the 
 
 ### Current Sources - Action
 
+For Action, there are three buttons or actions that an admin can do:
+1.  Show Details
+2.  Edit
+3.  Delete
 
+<img width="1078" height="55" alt="Screenshot 2026-04-21 at 9 24 25 PM" src="https://github.com/user-attachments/assets/dcced461-02f8-43ff-a5df-d8ef2a4eaf43" />
+
+For Show Details, if you press this button, it will show the number of articles analyzed related to that domain, the average credibility score, and the last time there was an update related to this domain.  
+
+<img width="1080" height="130" alt="Screenshot 2026-04-21 at 9 25 32 PM" src="https://github.com/user-attachments/assets/5a5cc0b4-e36b-4e0b-90ad-807ff1f42409" />
+
+To hide these details, press the Hide Details button.  
+
+<img width="1092" height="59" alt="Screenshot 2026-04-21 at 9 30 53 PM" src="https://github.com/user-attachments/assets/0092b01d-3e03-4298-b843-09c4618b82aa" />
+
+For edit, press this button to edit information regarding the domain.  You can change the domain by typing in the bar in the Domain column.  Score cannot be changed as it is auto-calculated.  If you feel that you are satisfied with the changes, click on the Save button.     Otherwise, click on the Cancel button.  
+
+<img width="1107" height="61" alt="Screenshot 2026-04-21 at 9 31 53 PM" src="https://github.com/user-attachments/assets/8a6aec7b-e51a-4c62-9625-5a0f7a0adc87" />
+
+For Delete, press this button if you want to deactivate the domain from the database.  
+
+<img width="1089" height="59" alt="Screenshot 2026-04-21 at 9 37 42 PM" src="https://github.com/user-attachments/assets/38f6e2b8-8fff-4809-856e-91c8ffead06a" />
+
+Once pressed, a pop up will appear asking if you truly want to deactivate the domain from the database
+
+<img width="1440" height="900" alt="Screenshot 2026-04-21 at 9 39 15 PM" src="https://github.com/user-attachments/assets/4033b5fc-cf72-48bc-ab16-803b4fea3e0d" />
+
+If you click ok, the domain will be successfully deactivated.  You can restore the domain through pressing the Restore button.  
+
+<img width="1101" height="57" alt="Screenshot 2026-04-21 at 9 41 34 PM" src="https://github.com/user-attachments/assets/3ebf7aca-7f5c-4e66-87ed-3b5bcd655aa4" />
 
 
