@@ -13,6 +13,7 @@ Table of Contents
 - [[Admin User Interface and Dashboard]]
 - [[Browser Extension]]
 - [[User Manual]]
+  - [[Page and Text Analysis]]
   - [[Dashboard]]
   - [[Admin Dashboard]]
   - [[Navbar]]
